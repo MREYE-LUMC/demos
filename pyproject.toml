@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 dependencies = [
     "shinylive>=0.8.7",
     "visisipy==0.5.0",
-    "optiland==0.6.3",
+    "optiland==0.7.1",
     "paros==2.1.0",
     "sympy",
     "numpy",
